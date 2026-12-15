@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Float Recent Workspace",
+    "description": "Make the sidebar 'ordered by recently updated' actually work at the workspace-group level: when a task (new user message) arrives in a workspace, float that workspace to the top of the workspace tree. Built on the built-in session/event bus; no DSH kernel changes."
+  }
+}

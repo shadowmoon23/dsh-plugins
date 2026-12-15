@@ -1,0 +1,8 @@
+# 挂载声明：把本插件插入主机插件树。
+# - id: 主机内的挂载点 id（仅作标记）。
+# - name: 指向 package.json 的包名 —— 与安装时使用的名字保持一致。
+# - config: 本插件当前没有任何可配置项，保留空段以明确「无配置」。
+- insert:
+    - id: recent-workspace
+      name: 'dsh-recent-workspace'
+      config: {}

@@ -1,0 +1,42 @@
+{
+  "name": "dsh-recent-workspace",
+  "version": "0.1.1",
+  "type": "module",
+  "description": "让 DSH 侧栏「排序方式 = 最近更新」真正生效：工作区里只要有新的用户消息，该工作区就自动置顶，改完即生效、无需重启。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "workspace",
+    "sidebar",
+    "recent"
+  ],
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/zh.json",
+    "locale/en.json",
+    "icon.svg",
+    "docs/DETAIL.md",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shadowmoon23/dsh-plugins.git"
+  },
+  "homepage": "https://github.com/shadowmoon23/dsh-plugins#readme",
+  "bugs": {
+    "url": "https://github.com/shadowmoon23/dsh-plugins/issues"
+  }
+}

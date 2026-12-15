@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "最近工作区置顶",
+    "description": "让侧栏「排序方式=最近更新」真正生效：在工作区分组视图下，把刚刚有新任务的（所属）工作区自动移到列表最上方。基于内置 session/event 事件，不改动 DSH 内核。",
+    "detail": "docs/DETAIL.md"
+  }
+}
