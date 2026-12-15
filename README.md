@@ -5,7 +5,7 @@ DeepSeek Harness（DSH）社区插件合集，维护者：[@shadowmoon23](https:
 | 插件 | 作用 | 状态 |
 |---|---|---|
 | [dsh-recent-workspace](plugins/dsh-recent-workspace/) | 最近工作区置顶：侧栏「最近更新」在工作区分组视图下真正重排 | ✅ 可安装 |
-| [dsh-wide-chat](plugins/dsh-wide-chat/) | 消息区加宽：会话消息列铺满中心栏（仅留 32px 边距） | 待发布 |
+| dsh-wide-chat | 消息区加宽：会话消息列铺满中心栏（仅留 32px 边距） | 待发布（另仓） |
 
 ## 安装
 
