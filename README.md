@@ -10,10 +10,10 @@ DeepSeek Harness（DSH）社区插件合集，维护者：[@shadowmoon23](https:
 ## 安装
 
 ```sh
-dsh plugin --profile web add github:shadowmoon23/dsh-plugins#dsh-recent-workspace
+dsh plugin --profile web add github:shadowmoon23/dsh-plugins#path:/plugins/dsh-recent-workspace
 ```
 
-> 注：DSH 从仓库根目录读取 `package.json` 的 `dsh.bundle`；子目录插件通过 `#子包` 语法安装。
+> 子目录插件用 `#path:/plugins/<名>` 语法安装（与市场目录里的安装命令一致）。
 
 ## 约定
 
