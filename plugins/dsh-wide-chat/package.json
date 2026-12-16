@@ -1,0 +1,50 @@
+{
+  "name": "dsh-wide-chat",
+  "version": "1.1.1",
+  "description": "让 DSH 会话消息列铺满中心栏（仅留 32px 边距），随窗口最大化与侧边栏开合自动缩放；纯前端一条 CSS，不注册服务、不加工具。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "ui",
+    "chat-width",
+    "layout"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shadowmoon23/dsh-plugins.git"
+  },
+  "homepage": "https://github.com/shadowmoon23/dsh-plugins#readme",
+  "bugs": {
+    "url": "https://github.com/shadowmoon23/dsh-plugins/issues"
+  }
+}

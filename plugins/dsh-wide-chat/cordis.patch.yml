@@ -1,0 +1,4 @@
+# 挂载声明：把本插件插入主机插件树（本插件只有客户端半区，主机侧 apply 为空）。
+- insert:
+    - id: dsh-wide-chat
+      name: 'dsh-wide-chat'

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "消息区加宽",
+    "description": "让会话消息列铺满可见区域，随窗口最大化与侧边栏开合自动缩放。",
+    "detail": "docs/DETAIL.md"
+  }
+}

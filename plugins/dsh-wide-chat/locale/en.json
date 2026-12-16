@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Wide chat column",
+    "description": "Widens the chat message column to fill the visible column, so it scales with window maximize and sidebar toggling.",
+    "detail": "docs/DETAIL.md"
+  }
+}
